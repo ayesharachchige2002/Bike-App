@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@drawable/motorcyclebg">
+
+
+	<LinearLayout
+		android:orientation="vertical"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:padding="32dp"
+		android:gravity="center_horizontal">
+
+		<TextView
+			android:text="Login"
+			android:textSize="32sp"
+			android:textStyle="bold"
+			android:textColor="@android:color/white"
+			android:layout_marginBottom="32dp"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content" />
+
+		<com.google.android.material.textfield.TextInputLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginBottom="16dp"
+			app:boxBackgroundMode="outline"
+			app:boxStrokeColor="@android:color/white"
+			app:boxStrokeWidth="2dp">
+
+			<com.google.android.material.textfield.TextInputEditText
+				android:id="@+id/usernameInput"
+				android:hint="Username"
+				android:textColor="@android:color/white"
+				android:textColorHint="#AAA"
+				android:backgroundTint="@android:color/white"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content" />
+		</com.google.android.material.textfield.TextInputLayout>
+
+		<com.google.android.material.textfield.TextInputLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginBottom="24dp"
+			app:boxBackgroundMode="outline"
+			app:boxStrokeColor="@android:color/white"
+			app:boxStrokeWidth="2dp">
+
+			<com.google.android.material.textfield.TextInputEditText
+				android:id="@+id/passwordInput"
+				android:hint="Password"
+				android:inputType="textPassword"
+				android:textColor="@android:color/white"
+				android:textColorHint="#AAA"
+				android:backgroundTint="@android:color/white"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content" />
+		</com.google.android.material.textfield.TextInputLayout>
+
+		<com.google.android.material.button.MaterialButton
+			android:id="@+id/loginBtn"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:text="Login"
+			android:backgroundTint="#FF5733"
+			android:textColor="@android:color/white"
+			app:cornerRadius="16dp"
+			android:layout_marginBottom="12dp" />
+
+		<com.google.android.material.button.MaterialButton
+			android:id="@+id/biometricLoginBtn"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:text="Login with Biometrics"
+			android:layout_marginTop="16dp"
+			style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+			app:cornerRadius="16dp"
+			app:strokeColor="#FFFFFF"
+			app:strokeWidth="2dp"
+			android:textColor="@android:color/white"
+			app:icon="@drawable/ic_fingerprint"
+			app:iconTint="@android:color/white"
+			app:iconPadding="8dp"/>
+
+		<TextView
+			android:text="Forgot password?"
+			android:textColor="#AAAAAA"
+			android:textSize="14sp"
+			android:layout_marginTop="16dp"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content" />
+	</LinearLayout>
+</ScrollView>
